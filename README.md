@@ -1,24 +1,24 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=B00020&height=220&section=header&text=Siddhant%20Saravade&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Turning%20ideas%20into%20working%20code.&descAlignY=58&descSize=18" width="100%" alt="Siddhant Saravade" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=D62F3F&height=220&section=header&text=Siddhant%20Saravade&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Turning%20ideas%20into%20working%20code.&descAlignY=58&descSize=18" width="100%" alt="Siddhant Saravade" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=FFD60A&center=true&vCenter=true&width=650&lines=First-year+Computer+Engineering+Student;Web+Developer+Intern+at+Pillai+University;Learning+Full-Stack+Development;Building+FacilityBook" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=FFE8B0&center=true&vCenter=true&width=650&lines=First-year+Computer+Engineering+Student;Web+Developer+Intern+at+Pillai+University;Learning+Full-Stack+Development;Building+FacilityBook" alt="Typing introduction" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Pillai_University-B.Tech_Computer_Engineering-FFD60A?style=for-the-badge&labelColor=B00020&logo=googlescholar&logoColor=FFD60A" alt="Pillai University" />
-  <img src="https://img.shields.io/badge/New_Panvel-India-FFD60A?style=for-the-badge&labelColor=B00020&logo=googlemaps&logoColor=FFD60A" alt="New Panvel, India" />
+  <img src="https://img.shields.io/badge/Pillai_University-B.Tech_Computer_Engineering-FFE8B0?style=for-the-badge&labelColor=D62F3F&logo=googlescholar&logoColor=FFE8B0" alt="Pillai University" />
+  <img src="https://img.shields.io/badge/New_Panvel-India-FFE8B0?style=for-the-badge&labelColor=D62F3F&logo=googlemaps&logoColor=FFE8B0" alt="New Panvel, India" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/siddhant-saravade-3a660b433/"><img src="https://img.shields.io/badge/LinkedIn-B00020?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://github.com/SID24052008"><img src="https://img.shields.io/badge/GitHub-B00020?style=for-the-badge&logo=github&logoColor=FFD60A" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/siddhant-saravade-3a660b433/"><img src="https://img.shields.io/badge/LinkedIn-D62F3F?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://github.com/SID24052008"><img src="https://img.shields.io/badge/GitHub-D62F3F?style=for-the-badge&logo=github&logoColor=FFE8B0" alt="GitHub" /></a>
 </p>
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=B00020&height=60&text=About%20Me&fontSize=28&fontColor=FFD60A" width="100%" alt="About Me" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=D62F3F&height=60&text=About%20Me&fontSize=28&fontColor=FFE8B0" width="100%" alt="About Me" />
 
 - 🎓 I'm a **first-year Computer Engineering student** at **Pillai University**
 - 💼 Currently a **Web Developer Intern** at Pillai University
@@ -27,7 +27,7 @@
 
 > **Open to:** Internships · Project collaboration
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=B00020&height=60&text=Tech%20Stack&fontSize=28&fontColor=FFD60A" width="100%" alt="Tech Stack" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=D62F3F&height=60&text=Tech%20Stack&fontSize=28&fontColor=FFE8B0" width="100%" alt="Tech Stack" />
 
 **Languages**
 
@@ -52,7 +52,7 @@
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square)
 ![AutoCAD](https://img.shields.io/badge/AutoCAD-E51050?style=flat-square)
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=B00020&height=60&text=Where%20I%27m%20At&fontSize=28&fontColor=FFD60A" width="100%" alt="Where I'm At" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=D62F3F&height=60&text=Where%20I%27m%20At&fontSize=28&fontColor=FFE8B0" width="100%" alt="Where I'm At" />
 
 | Area | Level |
 |---|---|
@@ -62,7 +62,7 @@
 | **JavaScript, Java** | 🔵 Learning |
 | **Angular, Node.js/Fastify, PostgreSQL** | 🔵 Learning |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=B00020&height=60&text=Featured%20Projects&fontSize=28&fontColor=FFD60A" width="100%" alt="Featured Projects" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=D62F3F&height=60&text=Featured%20Projects&fontSize=28&fontColor=FFE8B0" width="100%" alt="Featured Projects" />
 
 ### 🏢 FacilityBook: Smart Facility Booking and Management
 
@@ -90,13 +90,13 @@ Show a hand gesture to the camera and get the matching emoji.
 |---|---|
 | **Stack** | JavaScript · HTML/CSS |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=B00020&height=60&text=Achievements&fontSize=28&fontColor=FFD60A" width="100%" alt="Achievements" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=D62F3F&height=60&text=Achievements&fontSize=28&fontColor=FFE8B0" width="100%" alt="Achievements" />
 
 | Recognition | Event |
 |---|---|
 | 🏅 **Selected in internal round** | Smart India Hackathon 2026, team Zenith Coders (SIH results awaited) |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=B00020&height=60&text=Certifications&fontSize=28&fontColor=FFD60A" width="100%" alt="Certifications" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=D62F3F&height=60&text=Certifications&fontSize=28&fontColor=FFE8B0" width="100%" alt="Certifications" />
 
 **Certificates**
 - Android & iOS App Developer, WhiteHat Jr
@@ -122,14 +122,14 @@ Show a hand gesture to the camera and get the matching emoji.
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=B00020&height=60&text=GitHub%20Analytics&fontSize=28&fontColor=FFD60A" width="100%" alt="GitHub Analytics" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=D62F3F&height=60&text=GitHub%20Analytics&fontSize=28&fontColor=FFE8B0" width="100%" alt="GitHub Analytics" />
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=SID24052008&show_icons=true&hide_border=true&bg_color=B00020&title_color=FFD60A&icon_color=FFD60A&text_color=FFFFFF" alt="GitHub stats" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=SID24052008&layout=compact&hide_border=true&bg_color=B00020&title_color=FFD60A&text_color=FFFFFF" alt="Most used languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=SID24052008&show_icons=true&hide_border=true&bg_color=D62F3F&title_color=FFE8B0&icon_color=FFE8B0&text_color=FFFFFF" alt="GitHub stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=SID24052008&layout=compact&hide_border=true&bg_color=D62F3F&title_color=FFE8B0&text_color=FFFFFF" alt="Most used languages" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=B00020&height=60&text=Current%20Focus&fontSize=28&fontColor=FFD60A" width="100%" alt="Current Focus" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=D62F3F&height=60&text=Current%20Focus&fontSize=28&fontColor=FFE8B0" width="100%" alt="Current Focus" />
 
 ```yaml
 learning:
@@ -139,4 +139,4 @@ building:
   - FacilityBook
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=B00020&height=120&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=D62F3F&height=120&section=footer" width="100%" alt="" />
