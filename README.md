@@ -1,84 +1,102 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0B1020&height=220&section=header&text=Siddhant%20Saravade&fontSize=55&fontColor=D4B483&desc=Turning%20ideas%20into%20working%20code.&descAlignY=55&descSize=18" width="100%" alt="Siddhant Saravade" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=2E1065&height=220&section=header&text=Siddhant%20Saravade&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Turning%20ideas%20into%20working%20code.&descAlignY=58&descSize=18" width="100%" alt="Siddhant Saravade" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Pillai_University-First--year_B.Tech_Computer_Engineering-D4B483?style=for-the-badge&labelColor=0B1020" alt="Pillai University, First-year B.Tech Computer Engineering" />
-  <img src="https://img.shields.io/badge/New_Panvel-India-D4B483?style=for-the-badge&labelColor=0B1020" alt="New Panvel, India" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&width=650&lines=First-year+Computer+Engineering+Student;Web+Developer+Intern+at+Pillai+University;Learning+Full-Stack+Development;Building+FacilityBook" alt="Typing introduction" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/siddhant-saravade-3a660b433/"><img src="https://img.shields.io/badge/Connect-LinkedIn-D4B483?style=for-the-badge&labelColor=0B1020" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/Pillai_University-B.Tech_Computer_Engineering-22D3EE?style=for-the-badge&labelColor=2E1065&logo=googlescholar&logoColor=22D3EE" alt="Pillai University" />
+  <img src="https://img.shields.io/badge/New_Panvel-India-22D3EE?style=for-the-badge&labelColor=2E1065&logo=googlemaps&logoColor=22D3EE" alt="New Panvel, India" />
 </p>
 
-## 🪐 About Me
+<p align="center">
+  <a href="https://www.linkedin.com/in/siddhant-saravade-3a660b433/"><img src="https://img.shields.io/badge/LinkedIn-2E1065?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://github.com/SID24052008"><img src="https://img.shields.io/badge/GitHub-2E1065?style=for-the-badge&logo=github&logoColor=22D3EE" alt="GitHub" /></a>
+</p>
 
-- 🎓 I'm a first-year B.Tech Computer Engineering student at Pillai University
-- 💼 Currently a Web Developer Intern at Pillai University
-- 🧠 Right now I'm learning full-stack development and building FacilityBook
-- ✨ Interested in full-stack web, AI and AI assistants, UI/UX design and testing/QA
-- 🤝 Open to: internships and project collaboration
+---
 
-## 🧰 Tech Stack
+<img src="https://capsule-render.vercel.app/api?type=rect&color=2E1065&height=60&text=About%20Me&fontSize=28&fontColor=22D3EE" width="100%" alt="About Me" />
+
+- 🎓 I'm a **first-year Computer Engineering student** at **Pillai University**
+- 💼 Currently a **Web Developer Intern** at Pillai University
+- 🧠 Learning **full-stack development** and building **FacilityBook**
+- ✨ Interested in full-stack web, AI assistants, UI/UX design and testing/QA
+
+> **Open to:** Internships · Project collaboration
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=2E1065&height=60&text=Tech%20Stack&fontSize=28&fontColor=22D3EE" width="100%" alt="Tech Stack" />
 
 **Languages**
 
-![HTML5](https://img.shields.io/badge/HTML5-0B1020?style=for-the-badge&logo=html5&logoColor=D4B483)
-![CSS](https://img.shields.io/badge/CSS-0B1020?style=for-the-badge&logo=css&logoColor=D4B483)
-![C](https://img.shields.io/badge/C-0B1020?style=for-the-badge&logo=c&logoColor=D4B483)
-![C++](https://img.shields.io/badge/C%2B%2B-0B1020?style=for-the-badge&logo=cplusplus&logoColor=D4B483)
-![JavaScript](https://img.shields.io/badge/JavaScript-0B1020?style=for-the-badge&logo=javascript&logoColor=D4B483)
-![Java](https://img.shields.io/badge/Java-0B1020?style=for-the-badge&logo=openjdk&logoColor=D4B483)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
-**Frontend**
+**Frontend, Backend & Databases**
 
-![Angular](https://img.shields.io/badge/Angular-0B1020?style=for-the-badge&logo=angular&logoColor=D4B483)
-
-**Backend & Databases**
-
-![Node.js](https://img.shields.io/badge/Node.js-0B1020?style=for-the-badge&logo=nodedotjs&logoColor=D4B483)
-![Fastify](https://img.shields.io/badge/Fastify-0B1020?style=for-the-badge&logo=fastify&logoColor=D4B483)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B1020?style=for-the-badge&logo=postgresql&logoColor=D4B483)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 **Tools**
 
-![Git](https://img.shields.io/badge/Git-0B1020?style=for-the-badge&logo=git&logoColor=D4B483)
-![GitHub](https://img.shields.io/badge/GitHub-0B1020?style=for-the-badge&logo=github&logoColor=D4B483)
-![VS Code](https://img.shields.io/badge/VS_Code-0B1020?style=for-the-badge)
-![AutoCAD](https://img.shields.io/badge/AutoCAD-0B1020?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square)
+![AutoCAD](https://img.shields.io/badge/AutoCAD-E51050?style=flat-square)
 
-## 🤖 Where I'm At
+<img src="https://capsule-render.vercel.app/api?type=rect&color=2E1065&height=60&text=Where%20I%27m%20At&fontSize=28&fontColor=22D3EE" width="100%" alt="Where I'm At" />
 
-| Area | Level | Details |
-|---|---|---|
-| HTML/CSS, C, C++ | Comfortable | Core languages I work with |
-| VS Code, AutoCAD | Comfortable | Coding and engineering drawing |
-| Git & GitHub | Building | Version control and hosting projects |
-| JavaScript, Java | Learning | Growing my programming skills |
-| Angular, Node.js/Fastify, PostgreSQL | Learning | Full-stack development |
-
-## 💜 Featured Projects
-
-### FacilityBook: Smart Facility Booking and Management System
-A team project to make booking and managing facilities easier. I work on UI/UX design and basic testing. *(In progress)*
-
-### TaskFlow: Team To-Do App
-A team task management app where I handle testing, test cases and maintenance. I also added an AI Productivity & Priority Assistant and due-task notifications on login.
-
-**Stack:** Angular · Node.js (Fastify) · PostgreSQL · Gemini and Grok APIs
-
-### Gesture to Emoji
-Recognises hand gestures through a camera and shows the matching emoji.
-
-**Stack:** JavaScript · HTML/CSS
-
-## 🏆 Achievements
-
-| Result | Event |
+| Area | Level |
 |---|---|
-| 🏆 Selected (internal round) | Smart India Hackathon 2026, team Zenith Coders. SIH results awaited. |
+| **HTML/CSS, C, C++** | 🟢 Comfortable |
+| **VS Code, AutoCAD** | 🟢 Comfortable |
+| **Git & GitHub** | 🟡 Building |
+| **JavaScript, Java** | 🔵 Learning |
+| **Angular, Node.js/Fastify, PostgreSQL** | 🔵 Learning |
 
-## 📜 Certifications
+<img src="https://capsule-render.vercel.app/api?type=rect&color=2E1065&height=60&text=Featured%20Projects&fontSize=28&fontColor=22D3EE" width="100%" alt="Featured Projects" />
+
+### 🏢 FacilityBook: Smart Facility Booking and Management
+
+A team project to make booking and managing facilities easier.
+
+| | |
+|---|---|
+| **My role** | UI/UX design and basic testing |
+| **Status** | In progress |
+
+### ✅ TaskFlow: Team To-Do App
+
+A team task manager with an AI Productivity & Priority Assistant and due-task notifications on login.
+
+| | |
+|---|---|
+| **Stack** | Angular · Node.js (Fastify) · PostgreSQL · Gemini and Grok APIs |
+| **My role** | Testing, test cases, maintenance, the AI assistant and notifications |
+
+### ✋ Gesture to Emoji
+
+Show a hand gesture to the camera and get the matching emoji.
+
+| | |
+|---|---|
+| **Stack** | JavaScript · HTML/CSS |
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=2E1065&height=60&text=Achievements&fontSize=28&fontColor=22D3EE" width="100%" alt="Achievements" />
+
+| Recognition | Event |
+|---|---|
+| 🏅 **Selected in internal round** | Smart India Hackathon 2026, team Zenith Coders (SIH results awaited) |
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=2E1065&height=60&text=Certifications&fontSize=28&fontColor=22D3EE" width="100%" alt="Certifications" />
 
 **Certificates**
 - Android & iOS App Developer, WhiteHat Jr
@@ -90,7 +108,9 @@ Recognises hand gestures through a camera and shows the matching emoji.
 - C for Beginners, Great Learning
 - Introduction to Programming Using Java, Great Learning
 
-**Workshops**
+<details>
+<summary><b>Workshops (click to expand)</b></summary>
+
 - Gen AI Engineering Mastermind, Outskill
 - Gen AI Mastermind, Outskill
 - AI Orchestrator, Outskill & GrowthSchool
@@ -100,13 +120,11 @@ Recognises hand gestures through a camera and shows the matching emoji.
 - Prompt to Product: Start Your AI Journey, CSI of Pillai University
 - Forward Deployed Engineer, CSI of Pillai University
 
-## 🎯 Current Focus
+</details>
 
-```yaml
-learning:
-  - Full-stack development (Angular, Fastify, PostgreSQL)
-building:
-  - FacilityBook
-```
+<img src="https://capsule-render.vercel.app/api?type=rect&color=2E1065&height=60&text=GitHub%20Analytics&fontSize=28&fontColor=22D3EE" width="100%" alt="GitHub Analytics" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0B1020&height=120&section=footer" width="100%" alt="" />
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=SID24052008&show_icons=true&hide_border=true&bg_color=2E1065&title_color=22D3EE&icon_color=22D3EE&text_color=FFFFFF" alt="GitHub stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=SID24052008&layout=compact&hide_border=true&bg_color=2E1065&title_color=22D3EE&text_color=FFFFFF" alt="Most used languages" />
+</p>
